@@ -1,0 +1,16 @@
+{
+  "name": "cloudtalk-performance",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/timestamp_converter_perf_test.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "k6 run dist/timestamp_converter_perf_test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/k6": "^1.3.0",
+    "typescript": "^5.5.3"
+  },
+  "private": true
+}
